@@ -21,7 +21,7 @@ The pages are divided as to avoid GitHub rendering errors when they are too long
 
 # Advice for downloads
 
-## Where to get dictionaries (.slob) files
+## Where to get dictionaries (.slob files
 
 * The above wiki pages links should be the reference for getting dictionary files. Please try to keep them updated.
 * The [FTP server at RWTH Aachen](https://ftp.halifax.rwth-aachen.de/aarddict) hosts a lot of files, mainly Wikipedia, in multiple languages, some of which might not be listed in this Wiki. Maintained by AardFeeder at web.de.
