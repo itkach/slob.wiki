@@ -327,13 +327,13 @@ ECDICT English-Chinese dictionary
 
 Digital Pāḷi Dictionary
 ===========================================================
-:file: dpd-2025-07-09.slob
-:size: 576683648 (550M)
-:sha1: c285f2610824e5cc2707f6997b7dff3bb172af10
-:sha256: 5d522b585e65ee8b0aeefd8be45f44753c000671ae07cd12892035bfb38a0c0c
-:site: https://github.com/digitalpalidictionary/dpd-db/releases/tag/v0.2.20250709
-:url: https://mega.nz/file/E0NR2SAL#G7Dmqf9cxdZ8pDU7pJP_sp-SzdcWp-pTkz37uS39B18
-:notes: Bilingual Pāli-English dictionary converted from GoldenDict (stardict) with pyglossary
+:file: dpd-slob.zip
+:size: 288M - (expands to ~1GB)
+:sha256:
+d070835ad873bfcd9eca2d49b3efff2bba22606ddffd6d44ea1af12092c74fa7
+:site: https://github.com/digitalpalidictionary/dpd-db/
+:url: https://github.com/digitalpalidictionary/dpd-db/releases/download/v0.4.20260531/dpd-slob.zip
+:notes: Potentially newer releases available at https://github.com/digitalpalidictionary/dpd-db/releases/
 
 SBS Pāḷi-Russian Dictionary
 ===========================================================
