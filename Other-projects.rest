@@ -329,11 +329,10 @@ Digital Pāḷi Dictionary
 ===========================================================
 :file: dpd-slob.zip
 :size: 288M - (expands to ~1GB)
-:sha256:
-d070835ad873bfcd9eca2d49b3efff2bba22606ddffd6d44ea1af12092c74fa7
+:sha256: d070835ad873bfcd9eca2d49b3efff2bba22606ddffd6d44ea1af12092c74fa7
 :site: https://github.com/digitalpalidictionary/dpd-db/
 :url: https://github.com/digitalpalidictionary/dpd-db/releases/download/v0.4.20260531/dpd-slob.zip
-:notes: Potentially newer releases available at https://github.com/digitalpalidictionary/dpd-db/releases/
+:notes: Potentially newer releases available on their release page, https://github.com/digitalpalidictionary/dpd-db/releases/.
 
 SBS Pāḷi-Russian Dictionary
 ===========================================================
