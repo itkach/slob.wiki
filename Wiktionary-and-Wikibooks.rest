@@ -44,6 +44,14 @@ Portuguese
 :sha1:  984545611e7d0ede09928784ab73d55b50896eaa
 :url: https://drive.google.com/file/d/10gqjRKhAXo1RSiAbr4hvkzO8UGu0BPhy/view?usp=sharing
 
+Czech
+----------
+:file: cswiktionary-NS0-20261120-ENTERPRISE-HTML.slob
+:size: 56970177 bytes
+:sha1:  ff6806bd65b385d0df15dc0aa36daa08d6a1c6ec
+:sha256: 4c88adb7d70a6e6508739cdc405b45a392ba615a41a5c28443860de4e427adfe
+:url: https://drive.google.com/file/d/1sdbH-LY5omS0Q_u8h0CwyeyDWdJH6ob3/view?usp=sharing
+
 Greek
 -----
 :file: elwiktionary-NS0-20220420-ENTERPRISE-HTML.slob
